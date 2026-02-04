@@ -1,0 +1,9 @@
+{
+    "wifi_ssid": "SLUKOVI",
+    "wifi_pass": "Nkf45800",
+    "mqtt_broker": "6b21f01c6a0e4cc08a8ae8d7acbcecb5.s1.eu.hivemq.cloud",
+    "mqtt_port": 8883,
+    "mqtt_user": "pico-w",
+    "mqtt_pass": "Lolopolo123",
+    "mqtt_topic": "light/grid"
+}
